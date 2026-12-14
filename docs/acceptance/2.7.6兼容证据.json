@@ -1,0 +1,397 @@
+{
+  "gameSha256": "4bd9d50dc59e7ca4eb7ba7d9fdd528eb51a69a7d5b17c3e49987478c8e87e448",
+  "coreSha256": "f2f3a9c71d62b25f999a48dcd3899d2baa569f9090287df14ef174d6ebc70463",
+  "build": 25866301,
+  "sessions": {
+    "r2": {
+      "pid": 30760,
+      "redirected": 1,
+      "logSha256": "fe09b0fffe43c49a221b9dadcc1d1e5e43ba46ce029d6c236bad6cbbf91e9f82",
+      "records": [],
+      "firstGameplay": [],
+      "lastGameplay": [],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T10:38:37.511449+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 0
+    },
+    "r3": {
+      "pid": 9904,
+      "redirected": 1,
+      "logSha256": "c3e9a53bca5ecef1f9ed9382765c681fc32591ac3b9991038c493ddab1503cb6",
+      "records": [
+        "[19:29:59.482][INFO ][tid 6388] state_watch: status=2 sequence=1443 epoch=4 scene=286 name=layout_mainMenu players=0",
+        "[19:30:24.783][INFO ][tid 6388] state_watch: status=2 sequence=5985 epoch=5 scene=270 name=layout_hub players=1"
+      ],
+      "firstGameplay": [],
+      "lastGameplay": [],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T11:36:24.511817+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 0
+    },
+    "r4": {
+      "pid": 37060,
+      "redirected": 1,
+      "logSha256": "093b929c9edc9a9f5cd0bf6f360004a1baa109855332a22bb96bc9fc4d1792f3",
+      "records": [
+        "[19:51:34.923][INFO ][tid 31996] state_watch: status=2 sequence=1115 epoch=4 scene=286 name=layout_mainMenu players=0",
+        "[19:51:45.948][INFO ][tid 31996] state_watch: status=2 sequence=1746 epoch=5 scene=270 name=layout_hub players=1"
+      ],
+      "firstGameplay": [],
+      "lastGameplay": [],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T11:56:10.167547+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 0
+    },
+    "r5": {
+      "pid": 15132,
+      "redirected": 1,
+      "logSha256": "2af7248fdb565d758e1cc6f315bd1aed2790f87d369ba9c3480f2b373b58b6a8",
+      "records": [
+        "[19:56:33.287][INFO ][tid 23156] native_image_sample: request id=33928 error=0 handle=1",
+        "[19:56:50.315][INFO ][tid 38552] state_watch: status=2 sequence=963 epoch=4 scene=286 name=layout_mainMenu players=0",
+        "[19:57:12.304][INFO ][tid 23156] native_image_sample: status=4 error=0 applies=1 restores=1",
+        "[19:57:12.304][INFO ][tid 23156] native_image_sample: cycle=1 complete",
+        "[19:57:16.361][INFO ][tid 38552] state_watch: status=2 sequence=2446 epoch=5 scene=270 name=layout_hub players=1",
+        "[19:57:16.493][INFO ][tid 33908] P0: layout_hub 1673,382 hp=300.0/300.0 mana=0.0/0.0 aura=0 spells=0,0,0,0 valid=0",
+        "[19:58:06.716][INFO ][tid 33908] P0: layout_hub 3285,1582 hp=300.0/300.0 mana=0.0/0.0 aura=0 spells=0,0,0,0 valid=0",
+        "[19:58:25.802][INFO ][tid 33908] P0: layout_game 2651,3936 hp=330.0/330.0 mana=6.0/6.0 aura=246 spells=160,160,160,160 valid=1",
+        "[19:58:25.802][INFO ][tid 33908] P0: id=1 status=1 checkpoint=0 before=0 after=246 err=0",
+        "[19:58:34.661][INFO ][tid 33908] P0: id=6 status=1 checkpoint=0 before=246 after=0 err=0",
+        "[19:58:34.862][INFO ][tid 33908] P0: layout_game 2651,3936 hp=300.0/300.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[19:58:35.953][INFO ][tid 34224] build_selector: save result=0",
+        "[19:59:31.123][INFO ][tid 33908] P0: layout_game 2651,3936 hp=300.0/300.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[19:59:31.425][INFO ][tid 33908] P0: id=11 status=1 checkpoint=0 before=32 after=31 err=0",
+        "[19:59:32.127][INFO ][tid 33908] P0: layout_game 2651,3936 hp=300.0/300.0 mana=6.0/6.0 aura=0 spells=31,32,32,32 valid=1",
+        "[19:59:33.131][INFO ][tid 33908] P0: layout_game 2626,3936 hp=300.0/300.0 mana=5.0/6.0 aura=0 spells=31,32,32,32 valid=1",
+        "[19:59:33.632][INFO ][tid 33908] P0: id=12 status=1 checkpoint=0 before=31 after=32 err=0",
+        "[19:59:34.135][INFO ][tid 33908] P0: layout_game 2626,3936 hp=300.0/300.0 mana=5.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:00:53.437][INFO ][tid 33908] P0: id=13 status=1 checkpoint=2 before=0 after=246 err=0",
+        "[20:01:22.538][INFO ][tid 38552] state_watch: status=2 sequence=16918 epoch=8 scene=286 name=layout_mainMenu players=0"
+      ],
+      "firstGameplay": [
+        "P0: layout_game 0,0 hp=300.0/300.0 mana=6.0/6.0 aura=0 spells=160,160,160,160 valid=1"
+      ],
+      "lastGameplay": [
+        "P0: layout_game 2912,3904 hp=480.0/480.0 mana=6.0/6.0 aura=246 spells=32,32,32,32 valid=1"
+      ],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T12:01:41.364136+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 0
+    },
+    "r6": {
+      "pid": 23260,
+      "redirected": 1,
+      "logSha256": "e0434e4bbeb1dd56d199525bb6c944051aba04f8f7ece84d2b29f968befbc101",
+      "records": [
+        "[20:02:21.968][INFO ][tid 14036] state_watch: status=2 sequence=3723 epoch=4 scene=286 name=layout_mainMenu players=0",
+        "[20:02:34.140][INFO ][tid 8064] P0: id=1 status=1 checkpoint=2 before=246 after=0 err=0",
+        "[20:05:00.048][INFO ][tid 8064] P0: layout_game 2998,3904 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=31,31,31,31 valid=1",
+        "[20:05:01.051][INFO ][tid 8064] P0: layout_game 2998,3904 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,31,31,31 valid=1",
+        "[20:05:01.788][INFO ][tid 19948] build_selector: applied 4 slot operations",
+        "[20:05:02.058][INFO ][tid 8064] P0: layout_game 2998,3904 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:05:23.311][INFO ][tid 14036] state_watch: status=2 sequence=15395 epoch=6 scene=286 name=layout_mainMenu players=0"
+      ],
+      "firstGameplay": [
+        "P0: layout_game 2912,3758 hp=330.0/330.0 mana=5.0/6.0 aura=246 spells=32,32,32,32 valid=1"
+      ],
+      "lastGameplay": [
+        "P0: layout_game 2998,3904 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T12:05:34.699607+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 0
+    },
+    "r7": {
+      "pid": 30172,
+      "redirected": 1,
+      "logSha256": "477949218e1bc036947f8b75720a83b45f0fcc5a08a664f68d36b739773df056",
+      "records": [
+        "[20:06:28.265][INFO ][tid 35008] state_watch: status=2 sequence=10778 epoch=4 scene=286 name=layout_mainMenu players=0",
+        "[20:07:48.155][INFO ][tid 38320] native_event_watch: id=6 kind=2 source=33505d9 thread=35908 run=48 supported=15 before=444.000 after=416.077 amount=27.923 content_kind=0 content_id=0",
+        "[20:07:48.195][INFO ][tid 21392] event_responder: event=6 kind=1 queued=6 amount=27.923",
+        "[20:07:48.245][INFO ][tid 21392] event_responder: event=6 request=6 status=1 before=416.000 after=443.923 thread=35908",
+        "[20:07:48.768][INFO ][tid 8940] P0: layout_game 6128,3472 hp=444.0/444.0 mana=0.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:08:09.716][INFO ][tid 38320] native_event_watch: id=15 kind=4 source=2149e00 thread=35908 run=48 supported=15 before=90.000 after=91.000 amount=1.000 content_kind=3 content_id=1",
+        "[20:08:09.761][INFO ][tid 21392] event_responder: event=15 kind=2 queued=15 amount=1.000",
+        "[20:08:09.811][INFO ][tid 21392] event_responder: event=15 request=15 status=1 before=0.000 after=1.000 thread=35908",
+        "[20:08:09.876][INFO ][tid 8940] P0: layout_game 5883,3568 hp=432.0/432.0 mana=1.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:08:41.945][INFO ][tid 38320] native_event_watch: id=22 kind=8 source=16a3870 thread=35908 run=48 supported=15 before=0.000 after=0.000 amount=0.000 content_kind=4 content_id=2",
+        "[20:08:42.148][INFO ][tid 21392] event_responder: event=23 kind=1 queued=22 amount=23.269",
+        "[20:08:42.148][INFO ][tid 38320] native_event_watch: id=23 kind=2 source=33505d9 thread=35908 run=48 supported=15 before=423.000 after=399.731 amount=23.269 content_kind=0 content_id=0",
+        "[20:08:42.198][INFO ][tid 21392] event_responder: event=23 request=22 status=2 before=0.000 after=0.000 thread=35908",
+        "[20:08:42.281][INFO ][tid 35008] state_watch: status=2 sequence=37358 epoch=7 scene=286 name=layout_mainMenu players=0"
+      ],
+      "firstGameplay": [
+        "P0: layout_game 2912,3887 hp=300.0/300.0 mana=5.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "lastGameplay": [
+        "P0: layout_game 5678,3568 hp=423.0/423.0 mana=0.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T12:09:10.301260+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 1,
+      "isolatedRunCleared": true
+    },
+    "r8": {
+      "pid": 12052,
+      "redirected": 1,
+      "logSha256": "4f1c3765cd271595d13f8239b140305cc05992dc8640d0a33715ae017d9b1f3c",
+      "records": [
+        "[20:09:59.608][INFO ][tid 24756] state_watch: status=2 sequence=7263 epoch=4 scene=286 name=layout_mainMenu players=0",
+        "[20:10:48.207][INFO ][tid 24756] state_watch: P1 health=0.000 max_health=423.000",
+        "[20:11:06.239][INFO ][tid 24756] state_watch: P1 health=0.000 max_health=414.000",
+        "[20:11:06.260][INFO ][tid 11140] native_event_watch: id=22 kind=2 source=33505d9 thread=10556 run=48 supported=15 before=4.000 after=0.000 amount=4.000 content_kind=0 content_id=0",
+        "[20:11:06.260][INFO ][tid 11140] native_event_watch: id=23 kind=8 source=372add0 thread=10556 run=48 supported=15 before=0.000 after=0.000 amount=0.000 content_kind=4 content_id=0"
+      ],
+      "firstGameplay": [
+        "P0: layout_game 6864,2614 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "lastGameplay": [
+        "P0: layout_game 6074,3472 hp=0.0/414.0 mana=0.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T12:13:34.644205+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 1,
+      "isolatedRunCleared": true
+    },
+    "r9": {
+      "pid": 37148,
+      "redirected": 1,
+      "logSha256": "d458f84396d266e11066661f1b5b839d75ccf06417286a747a5e1b84fb935f8e",
+      "records": [
+        "[20:15:21.640][INFO ][tid 32660] state_watch: status=2 sequence=3970 epoch=4 scene=286 name=layout_mainMenu players=0"
+      ],
+      "firstGameplay": [
+        "P0: layout_game 6864,2633 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "lastGameplay": [
+        "P0: layout_game 6950,2704 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T12:15:51.286037+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 0
+    },
+    "r10": {
+      "pid": 31452,
+      "redirected": 1,
+      "logSha256": "a17f8dd61fffe7e66d0566e2684f22da484a04671085ad690ac15dad8ee473a5",
+      "records": [
+        "[20:16:23.775][INFO ][tid 12280] state_watch: status=2 sequence=5639 epoch=4 scene=286 name=layout_mainMenu players=0"
+      ],
+      "firstGameplay": [
+        "P0: layout_game 3616,2843 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "lastGameplay": [
+        "P0: layout_game 4435,3136 hp=446.0/447.0 mana=0.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T12:18:15.042582+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 0
+    },
+    "r11": {
+      "pid": 36100,
+      "redirected": 1,
+      "logSha256": "14cc42f6bc9841237395729f112829c7f9b5b5737aa451cf36f3458038712f27",
+      "records": [
+        "[20:18:59.155][INFO ][tid 30620] state_watch: status=2 sequence=1803 epoch=4 scene=286 name=layout_mainMenu players=0",
+        "[20:19:44.715][INFO ][tid 15504] P0: layout_game 4292,3136 hp=405.0/405.0 mana=2.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:20:26.913][INFO ][tid 15504] P0: layout_game 4346,3136 hp=405.0/405.0 mana=2.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:20:40.981][INFO ][tid 15504] P0: layout_game 4418,3136 hp=397.0/399.0 mana=0.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:20:59.636][INFO ][tid 30620] state_watch: status=2 sequence=22938 epoch=6 scene=293 name=layout_credits players=0",
+        "[20:21:11.895][INFO ][tid 36212] native_event_watch: id=5 kind=8 source=372ae10 thread=15944 run=48 supported=15 before=0.000 after=0.000 amount=0.000 content_kind=4 content_id=1",
+        "[20:21:46.474][INFO ][tid 30620] state_watch: status=2 sequence=38647 epoch=8 scene=270 name=layout_hub players=1"
+      ],
+      "firstGameplay": [
+        "P0: layout_game 2656,3136 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "lastGameplay": [
+        "P0: layout_game 3285,2560 hp=397.0/399.0 mana=0.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T12:21:54.253140+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 1,
+      "isolatedRunCleared": true
+    },
+    "r12": {
+      "pid": 31468,
+      "redirected": 1,
+      "logSha256": "c2f302bc4dbb87b3ae0a352985309c7b584464b763ca7293d254cf420ebc3a66",
+      "records": [
+        "[20:22:27.147][INFO ][tid 38832] state_watch: status=2 sequence=1763 epoch=4 scene=286 name=layout_mainMenu players=0",
+        "[20:24:08.209][INFO ][tid 34300] P0: layout_game 4383,3136 hp=475.0/475.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:25:13.545][INFO ][tid 34300] P0: layout_game 2592,5072 hp=430.0/430.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1",
+        "[20:25:39.274][INFO ][tid 38832] state_watch: status=2 sequence=59664 epoch=7 scene=286 name=layout_mainMenu players=0"
+      ],
+      "firstGameplay": [
+        "P0: layout_game 3616,2845 hp=450.0/450.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "lastGameplay": [
+        "P0: layout_game 2592,5072 hp=430.0/430.0 mana=6.0/6.0 aura=0 spells=32,32,32,32 valid=1"
+      ],
+      "saveVerification": {
+        "format": 1,
+        "kind": "save-protection-result",
+        "checkedAt": "2026-12-14T12:25:54.906201+00:00",
+        "unchanged": true,
+        "filesChecked": 4,
+        "added": [],
+        "removed": [],
+        "changed": []
+      },
+      "endCount": 0
+    }
+  },
+  "screenshots": {
+    "P0-主菜单替换.png": {
+      "sha256": "82d03655ac12cff98278ee2b61a5ce430465d6f79819b85fb5519162ba120a4c",
+      "source": "r5"
+    },
+    "P0-主菜单恢复.png": {
+      "sha256": "4d75f62c262f85cf30351fb104f7cb8ae60d9fc343db883d7765d1bc3dc080db",
+      "source": "r5"
+    },
+    "P0-预设恢复.png": {
+      "sha256": "bd4ceca012d85cb88f434ce3f6c857171137c43542ef783ecd2a139267562370",
+      "source": "r6"
+    },
+    "P0-放弃确认前.png": {
+      "sha256": "5a517d5dcdd15c4418b3addd0c1007fc4f4b9bd1814ec2edeca32a13892ff0e3",
+      "source": "r7"
+    },
+    "P0-死亡结算.png": {
+      "sha256": "5e9656a2116a7ba0b643b3a7171784d608bd8243a13e4097646a8bc883393844",
+      "source": "r8"
+    },
+    "P0-蛇夫座第二阶段.png": {
+      "sha256": "314fa66ba6bb6db5925a234b5b40791deb177e172359c77f189d70971b0e08f1",
+      "source": "r11"
+    },
+    "P0-胜利结算.png": {
+      "sha256": "7d4878e52f1f6d4a7f6cb5d370370bab6b4226b803f1293b0080d9787c951e6e",
+      "source": "r11"
+    },
+    "P0-长按开箱.png": {
+      "sha256": "3ab3245d9c498c712a8e7f78314213debc3ebe4f82071e6f0aaa9286c84d852b",
+      "source": "r12"
+    },
+    "P0-第五世界.png": {
+      "sha256": "03a7ef9c6e1da20e671c2e84fd5da642ae0d16650cc1516ac539bcf6f8847367",
+      "source": "r12"
+    }
+  },
+  "scope": "隔离副本，单人。r9 至 r12 仅在测试副本配置房间和首领基础生命。胜利取 r11，两个阶段均通过战斗推进。",
+  "saveCheck": {
+    "format": 1,
+    "kind": "save-protection-result",
+    "checkedAt": "2026-12-14T12:27:45.906322+00:00",
+    "unchanged": true,
+    "filesChecked": 4,
+    "added": [],
+    "removed": [],
+    "changed": []
+  },
+  "transition": {
+    "world": 5,
+    "room": 1,
+    "layout": "layout_room_intro_E",
+    "inputs": [
+      "1797251042.8758264 e:5.5",
+      "1797251059.357508 e:3.3",
+      "1797251083.1743228 e:3.1",
+      "1797251109.8067164 e:3.4"
+    ]
+  },
+  "presetSha256": "332a18e1dd6e72c2251c32d3cffe928dd09edd36b3302a2bc8abe6758aa43137",
+  "balanceRestored": true,
+  "observations": {
+    "startup": "r5 大厅 300/300，移动进战斗。r5、r6、r7、r12 使用游戏菜单正常退出。各轮确认重定向和加载核心。",
+    "equipment": "r5 光环 0→246→0，生命上限 300→330→300。普通技能首槽 32→31，实际施放法力 6→5，再还原 32。",
+    "recovery": "r7 受伤事件 6 的回血请求成功，416→443.923，状态读数 444。水晶事件 15 触发补法。",
+    "pickup": "r7 水晶 90→91，事件 15 对应法力请求 15，0→1，实读 1。",
+    "endings": "r7 确认放弃、r8 自然死亡、r11 两阶段蛇夫座胜利各一次，返回大厅后无重复。r11 使用隔离关卡和低生命夹具。r12 双子座、长按 E 开箱过门、保存退出均无结束。",
+    "presets": "r5 保存 44 字节预设，r6 重启后将四槽改成 31，窗口模式菜单一次恢复四个 32。全屏曾出现停顿，未认证全屏稳定性。",
+    "checkpoint": "r5、r6、r7 三个独立进程首次有效战斗读数 0→246→0，前两次写入 checkpoint=2，重启实读。",
+    "resources": "r5 图片 33928（1600×900）在同一主菜单可见，应用及恢复各一次，周期完成。",
+    "saveProtection": "r2 至 r12 共 11 个加载会话退出后逐一校验，且首轮基线与最终文件集合、四个哈希一致。"
+  }
+}

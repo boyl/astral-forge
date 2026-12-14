@@ -24,7 +24,7 @@
 - `aamod-0.1.9-dev-source.zip`：可独立构建的源码。
 - `aamod-0.1.9-dev-sha256.json`：归档与逐文件 SHA-256 清单。
 
-本次已验证 **Steam Windows x64 · Astral Ascent 2.7.3 · 单人**。运行时按代码、字段和调用关系逐项验证能力，不以版本号或 EXE 哈希作为功能白名单。哈希用于诊断和制品核对；范围、实机结果及未覆盖项见 [更新验收](docs/acceptance/更新兼容性.md) 与 [试用验收矩阵](docs/试用验收矩阵.md)。
+已在 **Steam Windows x64 · Astral Ascent 2.7.6 · 单人** 完成 P0 验收。预设恢复在窗口模式通过，全屏稳定性待复测。运行时按代码、字段和调用关系验证能力，哈希用于诊断和制品核对。详见 [2.7.6 验收](docs/acceptance/2.7.6兼容性.md)、[2.7.3 历史验收](docs/acceptance/更新兼容性.md) 和 [试用验收矩阵](docs/试用验收矩阵.md)。
 
 ## 关键功能
 
