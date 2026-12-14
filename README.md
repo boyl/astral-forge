@@ -4,7 +4,7 @@
 
 基于原 aamod 的 MIT 源码和历史继续维护，为《星界战士》（Astral Ascent）的 C/C++ Mod 开发者提供加载器、版本化 C ABI 和游戏适配接口。
 
-当前 **0.1.9-dev · 2026-10-11 兼容修订：开发者试用预发布**。按可服务更多开发者的方向设计，当前以少量开发者试用标准交付。
+当前 **0.1.9-dev · 2026-12-14 兼容与维护工具预发布**。按可服务更多开发者的方向设计，当前以少量开发者试用标准交付。
 
 ## 目录
 
@@ -18,11 +18,13 @@
 
 ## 下载与兼容
 
-前往 [本次兼容修订](https://github.com/boyl/astral-forge/releases/tag/v0.1.9-dev-20261011)：
+前往 [2.7.6 单人兼容与维护工具预发布](https://github.com/boyl/astral-forge/releases/tag/v0.1.9-dev-20261214) 下载所需文件。
 
-- `aamod-0.1.9-dev-runtime.zip`：加载器、预编译示例、SDK、安装器和文档。
-- `aamod-0.1.9-dev-source.zip`：可独立构建的源码。
+- `aamod-0.1.9-dev-runtime.zip`：加载器、预编译示例、SDK、安装器、新版诊断脚本和文档。
+- `aamod-0.1.9-dev-source.zip`：可独立构建的源码与游戏更新维护工具。
 - `aamod-0.1.9-dev-sha256.json`：归档与逐文件 SHA-256 清单。
+
+已安装 2026-10-11 兼容修订的用户无需重装核心。旧包诊断脚本会将 2.7.6 误报为不支持。请从新运行包执行 `tools/diagnose.ps1`，兼容性判断见下方验收记录。
 
 已在 **Steam Windows x64 · Astral Ascent 2.7.6 · 单人** 完成 P0 验收。预设恢复在窗口模式通过，全屏稳定性待复测。运行时按代码、字段和调用关系验证能力，哈希用于诊断和制品核对。详见 [2.7.6 验收](docs/acceptance/2.7.6兼容性.md)、[2.7.3 历史验收](docs/acceptance/更新兼容性.md) 和 [试用验收矩阵](docs/试用验收矩阵.md)。
 
